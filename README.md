@@ -24,7 +24,7 @@ Proyek ini adalah Tugas Portofolio AI berupa aplikasi keamanan siber berbasis we
 ## 🖼️ Tampilan Aplikasi
 
 ### Halaman Login
-<img width="1920" height="1026" alt="Halaman Login" src="https://github.com/user-attachments/assets/00586a79-e7c9-4d87-b698-a5d7a3836fdf" />
+<img width="1920" height="1034" alt="Deteksi Trojan" src="https://github.com/user-attachments/assets/fe436c13-4abb-4657-9c3e-09149989d8ce" />
 
 ### Halaman Scan URL
 <img width="1920" height="1031" alt="Halaman Scan URL" src="https://github.com/user-attachments/assets/9e1498b6-fa21-469c-ae0c-feab4daffef9" />
@@ -36,8 +36,7 @@ Proyek ini adalah Tugas Portofolio AI berupa aplikasi keamanan siber berbasis we
 <img width="1920" height="1037" alt="URL Tidak Dapat Diakses" src="https://github.com/user-attachments/assets/6d0ff964-92a5-4164-9c77-bc9ffca943bc" />
 
 ### Deteksi Trojan
-<img width="1920" height="1034" alt="Deteksi Trojan" src="https://github.com/user-attachments/assets/fe436c13-4abb-4657-9c3e-09149989d8ce" />
-
+<img width="1920" height="1026" alt="Halaman Login" src="https://github.com/user-attachments/assets/00586a79-e7c9-4d87-b698-a5d7a3836fdf" />
 ## 📊 Dataset
 
 * **Nama:** PhiUSIIL Phishing URL Dataset.
