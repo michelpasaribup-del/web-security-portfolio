@@ -1,0 +1,8 @@
+flask
+joblib
+pandas
+scikit-learn
+requests
+beautifulsoup4
+urllib3
+gunicorn
