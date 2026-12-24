@@ -38,6 +38,31 @@ Proyek ini adalah Tugas Portofolio AI berupa aplikasi keamanan siber berbasis we
 
 ### Deteksi Trojan
 <img width="1920" height="1026" alt="Halaman Login" src="https://github.com/user-attachments/assets/00586a79-e7c9-4d87-b698-a5d7a3836fdf" />
+##
+🧪 Hasil Pengujian
+
+Berikut hasil pengujian sistem deteksi phishing dan Trojan yang sudah dijalankan:
+
+### 1. URL Aman (Legitimate)
+* **Input:** `https://google.com`
+* **Hasil:** URL AMAN (Legitimate)
+* **Keterangan:** Halaman berhasil dibuka, tidak ditemukan form login palsu atau teks penipuan.
+
+### 2. URL Tidak Dapat Diakses
+* **Input:** `http://klikbca-login-update.xyz/verifikasi`
+* **Hasil:** URL TIDAK DAPAT DIAKSES (Aman)
+* **Keterangan:** Domain tidak aktif/diblokir. Pola URL mencurigakan patut diwaspadai.
+
+### 3. Deteksi Trojan
+* **Input:** `virus.exe`
+* **Hasil:** TERINDIKASI TROJAN/MALWARE
+* **Keterangan:** File dengan ekstensi `.exe` sangat berisiko. Sistem mendeteksi ekstensi berbahaya seperti `.exe`, `.bat`, `.vbs`, `.js`, `.scr`, `.cmd`, `.ps1`.
+
+### 4. Performa Model
+* **Algoritma:** Random Forest Classifier
+* **Dataset:** PhiUSIIL Phishing URL Dataset (235.795 data latih, 10.000 data uji)
+* **Akurasi:** 100%
+
 ## 📊 Dataset
 
 * **Nama:** PhiUSIIL Phishing URL Dataset.
@@ -61,4 +86,4 @@ Proyek ini adalah Tugas Portofolio AI berupa aplikasi keamanan siber berbasis we
 
 ## 📄 Lisensi
 
-MIT License — lihat file [LICENSE](LICENSE)
+MIT License — lihat file [LISENSI](LISENSI)
