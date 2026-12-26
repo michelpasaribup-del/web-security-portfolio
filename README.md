@@ -37,7 +37,7 @@ disini saya sudah mengetes link url di aplikasih yang saya buat dan hasilnya url
 disini saya sudah mengetes link url di aplikasih yang saya buat dan hasinya url aman tidak mengandung phising tetapi link url yang saya tes kosong isi url nya di dalam hingga tidak bisa di akses
 
 ### Hasil: URL Berbahaya (Phishing)
-<img width="1920" height="1034" alt="Hasil URL Berbahaya Phishing" src="LINK_GAMBAR_YANG_BARU" />
+<img width="1920" height="1034" alt="Hasil URL Berbahaya Phishing" src="LINK_GAMBAR_YANG_BARU.png" />
 
 # tes ketiga
 disini saya sudah mengetes link url di aplikasih yang saya buat dan hasinya  url berbahaya phising yang menandakan url yang kita tes mengandung phising 
