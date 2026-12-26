@@ -1,5 +1,4 @@
-# Klasifikasi URL Phishing Menggunakan Random Forest pada Dataset PhiUSIIL 235K dengan Live Web Scanning Berbasis Machine Learning
-
+# Klasifikasi URL Phishing Menggunakan Random Forest dengan Live Web Scanning
 Website klasifikasi URL phishing menggunakan algoritma Random Forest pada dataset PhiUSIIL 235K dengan live web scanning untuk mendeteksi halaman phishing secara langsung.
 
 ## Deskripsi Proyek
