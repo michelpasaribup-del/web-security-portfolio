@@ -42,7 +42,6 @@ disini saya sudah mengetes link url di aplikasih yang saya buat dan hasinya url 
 # tes ketiga
 disini saya sudah mengetes link url di aplikasih yang saya buat dan hasinya  url berbahaya phising yang menandakan url yang kita tes mengandung phising 
 
-
 ### Deteksi Trojan
 <img width="1920" height="1026" alt="Halaman Login" src="https://github.com/user-attachments/assets/00586a79-e7c9-4d87-b698-a5d7a3836fdf" />
 
