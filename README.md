@@ -26,21 +26,28 @@ setelah login kita akan masuk ke desbord, disini kita bisa mengecek link url ber
 ### Hasil: URL Aman
 <img width="1920" height="1036" alt="Hasil URL Aman" src="https://github.com/user-attachments/assets/b34112b6-1cbb-4d61-82b9-53c8d90ec69b" />
 
-tes pertama
-disi saya suda mengetes link url di aplikasih yang saya buat dan hasilnya url yang saya cek aman untuk di bukak atau di akses
+# tes pertama
+disini saya sudah mengetes link url di aplikasih yang saya buat dan hasilnya url yang saya cek aman untuk di bukak atau di akses
 
 
 ### Hasil: URL Tidak Dapat Diakses
 <img width="1920" height="1031" alt="Halaman Scan URL" src="https://github.com/user-attachments/assets/9e1498b6-fa21-469c-ae0c-feab4daffef9" />
 
-tes kedua
-disi saya suda mengetes link url di aplikasih yang saya buat dan hasinya url aman tidak mengandung phising tetapi link url yang saya tes kosong isi url nya di dalam hingga tidak bisa di akses
+# tes kedua
+disini saya sudah mengetes link url di aplikasih yang saya buat dan hasinya url aman tidak mengandung phising tetapi link url yang saya tes kosong isi url nya di dalam hingga tidak bisa di akses
 
 ### Hasil: URL Berbahaya (Phishing)
 <img width="1920" height="1034" alt="Hasil URL Berbahaya Phishing" src="LINK_GAMBAR_YANG_BARU" />
 
+# tes ketiga
+disini saya sudah mengetes link url di aplikasih yang saya buat dan hasinya  url berbahaya phising yang menandakan url yang kita tes mengandung phising 
+
+
 ### Deteksi Trojan
 <img width="1920" height="1026" alt="Halaman Login" src="https://github.com/user-attachments/assets/00586a79-e7c9-4d87-b698-a5d7a3836fdf" />
+
+# tes keempat
+disini saya sudah mengetes file di aplikasih yang saya buat dan hasinya terdeteksi file nya berisi troja dan malware menandakan filenya berbahaya  untuk di bukak 
 
 
 ## Hasil Pengujian
@@ -86,16 +93,4 @@ disi saya suda mengetes link url di aplikasih yang saya buat dan hasinya url ama
 - `app.py` — API Flask untuk live scanning
 - `model_phishing_235k.pkl` — Model Random Forest yang sudah dilatih
 
-## Cara Menjalankan
 
-1. Jalankan API Python: `python app.py`
-2. Jalankan Laravel: `php artisan serve`
-3. Buka `http://127.0.0.1:8000`
-
-## Lisensi
-
-MIT License — lihat file [LISENSI](LISENSI)
-
-## Tentang Proyek
-
-Proyek ini dibuat sebagai Tugas Portofolio AI oleh **Michel Pasaribu**.
